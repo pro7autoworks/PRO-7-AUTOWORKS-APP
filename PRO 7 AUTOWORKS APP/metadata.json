@@ -1,0 +1,6 @@
+{
+  "name": "PRO 7 AUTOWORKS Management System",
+  "description": "Mobile-first workshop management system for PRO 7 AUTOWORKS mechanics and administrators.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

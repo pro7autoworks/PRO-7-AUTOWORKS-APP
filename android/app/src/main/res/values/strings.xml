@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pro7 Auto Works</string>
+    <string name="title_activity_main">Pro7 Auto Works</string>
+    <string name="package_name">com.pro7autoworks.app</string>
+    <string name="custom_url_scheme">com.pro7autoworks.app</string>
+</resources>
